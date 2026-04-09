@@ -1,0 +1,54 @@
+# Changelog
+
+## [1.4.0](https://github.com/vergissberlin/apigee-hybride-development/compare/1.3.2...1.4.0) (2026-04-08)
+
+
+### Features
+
+* Enhance README and installation documentation with environment variable usage and non-interactive mode details ([0656194](https://github.com/vergissberlin/apigee-hybride-development/commit/06561940d0dd3f288ba32f15c67665a1373a5ae5))
+* Update README.md to include usage examples for new features and clarify installation steps ([7b87284](https://github.com/vergissberlin/apigee-hybride-development/commit/7b872841b554b65b1242978f4fc8709fa4a1ec03))
+
+
+### Documentation
+
+* Update README.md to clarify repository affiliation and enhance description of base image and included tools ([e7210a6](https://github.com/vergissberlin/apigee-hybride-development/commit/e7210a6617d35019d843a2dfc61b709f5487e318))
+
+## [1.3.2](https://github.com/vergissberlin/apigee-hybride-development/compare/1.3.1...1.3.2) (2026-04-08)
+
+
+### Bug Fixes
+
+* align Docker Hub image name with repository (apigee-hybride-development) ([df46a22](https://github.com/vergissberlin/apigee-hybride-development/commit/df46a2264eb4a360688e791be3beffee3ad748bc))
+
+
+### Documentation
+
+* Enhance documentation for Docker image publishing and Release Please setup ([655ced2](https://github.com/vergissberlin/apigee-hybride-development/commit/655ced2c8b5207d63c6c3577c65119b8793ae94e))
+* Update Contributing and docker-publish.yml to include weekly schedule for Docker image publishing ([776903d](https://github.com/vergissberlin/apigee-hybride-development/commit/776903d2164cf1a26b6361cb6a9c3de5eea477ec))
+
+
+### Chores
+
+* Add interactive setup script for Apigee Hybrid AKS installation and update documentation ([d8a7ec8](https://github.com/vergissberlin/apigee-hybride-development/commit/d8a7ec8d236bbeb2b84c05e95a260302e41b4223))
+* Refactor script directory resolution in apigee-hybrid-aks-setup.sh for improved symlink handling ([dff493a](https://github.com/vergissberlin/apigee-hybride-development/commit/dff493a29a099cd7157a436a1dd97cc7d822b302))
+* Update Dockerfile to append kubectl alias in both .zshrc and .bashrc for improved shell usability ([42f2893](https://github.com/vergissberlin/apigee-hybride-development/commit/42f2893dded8045a36410d75946252403fca7ad9))
+* Update Dockerfile to bump version to 1.3.1 and add OpenSSL package for enhanced functionality ([ad6bb6a](https://github.com/vergissberlin/apigee-hybride-development/commit/ad6bb6a36c7b2023d93e443f503a0b8e3a43cb05))
+* Update Dockerfile to create symlink for apigee-hybrid-aks-setup script and enhance README.md for script accessibility ([5e96b0c](https://github.com/vergissberlin/apigee-hybride-development/commit/5e96b0cd07474a6201fdcc5fcb8d337fa03189a6))
+
+## [1.3.1](https://github.com/vergissberlin/apigee-hybride-development/compare/1.3.0...1.3.1) (2026-04-08)
+
+
+### Chores
+
+* Enhance AGENT.md and Contributing with detailed guidance on GitHub Actions permissions and handling of unparsed commits ([5732a38](https://github.com/vergissberlin/apigee-hybride-development/commit/5732a386d7f0a902ec67c3e27ef2c6a20075702b))
+* Expand AGENT.md to include comprehensive guidelines on project context, commit messages, code changes, documentation, security, CI, and style ([73130cd](https://github.com/vergissberlin/apigee-hybride-development/commit/73130cd6909be09c9851a53400069bc79229ca5a))
+* Revise README.md to improve clarity on the CI process and update image publishing instructions ([38d00aa](https://github.com/vergissberlin/apigee-hybride-development/commit/38d00aa04255426a1d2e7bd8a7af8d7e3f125174))
+* Update AGENT.md and Dockerfile to clarify zsh configuration and ensure environment variables are appended correctly ([63fd519](https://github.com/vergissberlin/apigee-hybride-development/commit/63fd5196fb87a7b92c34817cf5b97c9f80be2025))
+* Update AGENT.md and Dockerfile to replace deprecated apt-get commands with apt for package installation ([03ee3e2](https://github.com/vergissberlin/apigee-hybride-development/commit/03ee3e2fb24ac530d9d86e82cfa1522d252bb67c))
+* Update AGENT.md, Dockerfile, and README.md to support multi-architecture builds and clarify local development instructions ([f829a55](https://github.com/vergissberlin/apigee-hybride-development/commit/f829a5583a816add23750268f0b41ba571a25a8a))
+* Update Contributing and Dockerfile to enhance Helm installation process and add Docker run command for local development ([df63df1](https://github.com/vergissberlin/apigee-hybride-development/commit/df63df1c0d1e7c1e63cfcb9f1ffa1f2a35b4a7cd))
+* Update Contributing and release-please.yml to clarify GitHub Actions permissions and token usage ([2c41631](https://github.com/vergissberlin/apigee-hybride-development/commit/2c416314acde6edcf9a1ad54c5965313f0fb420a))
+* Update Dockerfile and README.md to include zsh installation, set environment variables for Apigee Hybrid Helm charts, and enhance chart download instructions ([188b9f1](https://github.com/vergissberlin/apigee-hybride-development/commit/188b9f1b4e05dadffad30743b82383383236c570))
+* Update Dockerfile to reflect changes in Apigee Hybrid Helm chart repository, transitioning to OCI format for chart installation ([0fed12a](https://github.com/vergissberlin/apigee-hybride-development/commit/0fed12a6152a8d2674800c880132c2248266a3b6))
+* Update README.md to clarify the image publishing process and enhance the CI section ([640a64e](https://github.com/vergissberlin/apigee-hybride-development/commit/640a64eb21422ea57e55657f3e6b3f27cb931ee3))
+* Update README.md to include additional environment variables for Apigee Hybrid Helm charts and clarify image build instructions ([eeb9ddd](https://github.com/vergissberlin/apigee-hybride-development/commit/eeb9ddd062dd4f46dbab5cfe96acdbbd3794c1e2))
