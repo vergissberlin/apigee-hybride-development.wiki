@@ -28,7 +28,7 @@ All required tools are included in this Docker image:
 
 The published image is **`linux/amd64`**. On **Apple Silicon**, add **`--platform linux/amd64`** to `docker pull` / `docker run` (or use the repo **`justfile`**).
 
-If you want to run the **same image inside a Kubernetes cluster** (Job/Pod) with mounts and environment variables for GCP and Azure, see [run-in-kubernetes.md](docs/run-in-kubernetes).
+If you want to run the **same image inside a Kubernetes cluster** (Job/Pod) with mounts and environment variables for GCP and Azure, see [run-in-kubernetes.md](run-in-kubernetes).
 
 Start the development container:
 
@@ -51,7 +51,7 @@ bash /workspace/scripts/apigee-hybrid-aks-setup.sh
 
 The script loads [scripts/misc-cli-utils.sh](../scripts/misc-cli-utils.sh) for consistent terminal output (section headers, prompts, and command echoing).
 
-**Environment variables:** you can pass configuration with `docker run -e KEY=value`, `docker run --env-file .env`, or both. Injected variables are available to the script **without** any extra flag. The full list and non-interactive behaviour are documented in [setup-script-environment.md](docs/setup-script-environment).
+**Environment variables:** you can pass configuration with `docker run -e KEY=value`, `docker run --env-file .env`, or both. Injected variables are available to the script **without** any extra flag. The full list and non-interactive behaviour are documented in [setup-script-environment.md](setup-script-environment).
 
 **`--from-env`** (optional): source a mounted env file from the first existing path among `/workspace/.env`, `./apigee-hybrid.env`, and `$HOME/.apigee-hybrid.env`. Use this when you prefer a file over many `-e` options:
 

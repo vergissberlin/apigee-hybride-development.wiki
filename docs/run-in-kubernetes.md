@@ -2,7 +2,7 @@
 
 This document describes how to run **`vergissberlin/apigee-hybride-development`** as a **Pod**, **Job**, or **CronJob** inside a cluster. It complements the default [Quick Start](Home#quick-start), which assumes **`docker run`** on your workstation with host bind mounts (`~/.kube`, `~/.config/gcloud`).
 
-For automating **`apigee-hybrid-aks-setup`**, configure environment variables as in [setup-script-environment.md](docs/setup-script-environment) and set **`APIGEE_SETUP_NONINTERACTIVE=1`** when you need non-interactive execution.
+For automating **`apigee-hybrid-aks-setup`**, configure environment variables as in [setup-script-environment.md](setup-script-environment) and set **`APIGEE_SETUP_NONINTERACTIVE=1`** when you need non-interactive execution.
 
 ## When this is useful
 

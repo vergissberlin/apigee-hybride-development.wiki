@@ -35,11 +35,11 @@ docker run -it --rm --platform linux/amd64 \
 
 Or use [`just`](https://github.com/casey/just): `just pull` / `just run` (the repo `justfile` sets the platform for you).
 
-You can pass setup configuration with **`docker run -e KEY=value`**, **`--env-file .env`**, or a mounted file plus **`apigee-hybrid-aks-setup --from-env`** (see [docs/setup-script-environment](docs/setup-script-environment)). Set **`APIGEE_SETUP_NONINTERACTIVE=1`** to run without interactive prompts when all required variables are supplied.
+You can pass setup configuration with **`docker run -e KEY=value`**, **`--env-file .env`**, or a mounted file plus **`apigee-hybrid-aks-setup --from-env`** (see [setup-script-environment](setup-script-environment)). Set **`APIGEE_SETUP_NONINTERACTIVE=1`** to run without interactive prompts when all required variables are supplied.
 
 ## Running in Kubernetes
 
-To run this image as a **Pod**, **Job**, or **CronJob** inside a cluster (with **Google Cloud** and **Azure** credentials via Secrets and env vars instead of laptop bind mounts), see **[docs/run-in-kubernetes](docs/run-in-kubernetes)**.
+To run this image as a **Pod**, **Job**, or **CronJob** inside a cluster (with **Google Cloud** and **Azure** credentials via Secrets and env vars instead of laptop bind mounts), see **[run-in-kubernetes](run-in-kubernetes)**.
 
 Maintainers: where images are published, CI triggers, and registry setup are documented in [Contributing — Releases and CI](Contributing#releases-and-ci).
 
@@ -67,9 +67,9 @@ docker run -it --rm --platform linux/amd64 vergissberlin/apigee-hybride-developm
 
 For a full step-by-step guide to install Apigee Hybrid v1.16 on Azure AKS, see:
 
-📖 **[docs/install-apigee-hybrid](docs/install-apigee-hybrid)**
+📖 **[install-apigee-hybrid](install-apigee-hybrid)**
 
-The container image includes an **interactive setup script** at `/workspace/scripts/apigee-hybrid-aks-setup.sh` (also [scripts/apigee-hybrid-aks-setup.sh](https://github.com/vergissberlin/apigee-hybride-development/blob/main/scripts/apigee-hybrid-aks-setup.sh) in this repository). The same script is on `PATH` as `apigee-hybrid-aks-setup` (symlink in `/usr/bin`). It sources shared CLI helpers from [scripts/misc-cli-utils.sh](https://github.com/vergissberlin/apigee-hybride-development/blob/main/scripts/misc-cli-utils.sh) (colored banners, `info`/`warn`/`error`, `prompt`/`confirm`, `run_cmd`, etc.). It walks through Google’s official hybrid install steps **3–11** (namespace, service accounts, authentication, TLS, `overrides.yaml`, control-plane API access, cert-manager, CRDs, Helm installs), prompts for variables (or uses environment variables / defaults — see [docs/setup-script-environment](docs/setup-script-environment)), skips chart download when charts are already baked into the image, and highlights AKS-specific commands (for example `az aks get-credentials` and OIDC for Workload Identity Federation). Run `apigee-hybrid-aks-setup --help` (or `bash /workspace/scripts/apigee-hybrid-aks-setup.sh --help`) inside the container for usage and step names.
+The container image includes an **interactive setup script** at `/workspace/scripts/apigee-hybrid-aks-setup.sh` (also [scripts/apigee-hybrid-aks-setup.sh](https://github.com/vergissberlin/apigee-hybride-development/blob/main/scripts/apigee-hybrid-aks-setup.sh) in this repository). The same script is on `PATH` as `apigee-hybrid-aks-setup` (symlink in `/usr/bin`). It sources shared CLI helpers from [scripts/misc-cli-utils.sh](https://github.com/vergissberlin/apigee-hybride-development/blob/main/scripts/misc-cli-utils.sh) (colored banners, `info`/`warn`/`error`, `prompt`/`confirm`, `run_cmd`, etc.). It walks through Google’s official hybrid install steps **3–11** (namespace, service accounts, authentication, TLS, `overrides.yaml`, control-plane API access, cert-manager, CRDs, Helm installs), prompts for variables (or uses environment variables / defaults — see [setup-script-environment](setup-script-environment)), skips chart download when charts are already baked into the image, and highlights AKS-specific commands (for example `az aks get-credentials` and OIDC for Workload Identity Federation). Run `apigee-hybrid-aks-setup --help` (or `bash /workspace/scripts/apigee-hybrid-aks-setup.sh --help`) inside the container for usage and step names.
 
 The guide covers:
 
